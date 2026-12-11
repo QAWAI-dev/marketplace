@@ -1,0 +1,17 @@
+{
+  "name": "qawai",
+  "description": "Audits the code your AI wrote: start it from your agent, QAWAI verifies every finding.",
+  "version": "1.3.1",
+  "author": {
+    "name": "QAWAI",
+    "email": "support@qawai.dev",
+    "url": "https://qawai.dev"
+  },
+  "homepage": "https://qawai.dev",
+  "icon": "./icon.png",
+  "documentationUrl": "https://qawai.dev/help",
+  "supportUrl": "https://qawai.dev/help",
+  "privacyPolicyUrl": "https://qawai.dev/privacy",
+  "termsOfServiceUrl": "https://qawai.dev/terms",
+  "keywords": ["audit", "code-review", "security", "qa", "mcp"]
+}

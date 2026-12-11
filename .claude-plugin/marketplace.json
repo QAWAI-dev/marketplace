@@ -1,0 +1,17 @@
+{
+  "name": "qawai",
+  "owner": {
+    "name": "QAWAI"
+  },
+  "metadata": {
+    "description": "Audits the code your AI wrote: start it from your agent, QAWAI verifies every finding.",
+    "version": "1.3.1"
+  },
+  "plugins": [
+    {
+      "name": "qawai",
+      "source": "./plugins/qawai",
+      "description": "Audits the code your AI wrote: start it from your agent, QAWAI verifies every finding."
+    }
+  ]
+}
