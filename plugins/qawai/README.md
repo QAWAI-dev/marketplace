@@ -56,7 +56,8 @@ The audit runs on your computer. It reaches only these places:
   time, tokens and model names; never code, file names or finding text). The scorecard is on by default; turn it off
   with `npx qawai telemetry off`.
 - **registry.npmjs.org**: the names and versions of the packages your npm lockfile shows came from npm, to find known
-  security holes and updates. Never file contents. Turn it off with `npx qawai packages off`.
+  security holes and updates, and which QAWAI version is the newest. Never file contents. Turn it off with
+  `npx qawai packages off`.
 - **AI providers you hold keys for**: the list of their models, asked with that provider's own key.
 - **Your own deployed site**, only in a Full Audit you start with `--live-site`, and only after you prove you own the
   site: GET requests for its pages and files, with no cookies, logins or forms.
