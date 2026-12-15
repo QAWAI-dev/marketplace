@@ -64,7 +64,7 @@ The audit runs on your computer. It reaches only these places:
 - **Installing**: npm downloads the `qawai` package and its dependencies; one dependency fetches a prebuilt database
   engine from GitHub. The setup command on the account page also downloads Node.js from nodejs.org.
 
-Privacy notice: <https://qawai.dev/privacy.html>. Terms: <https://qawai.dev/terms>. Security reports:
+Privacy notice: <https://qawai.dev/privacy>. Terms: <https://qawai.dev/terms>. Security reports:
 <https://qawai.dev/security>.
 
 ## Updates

@@ -2,7 +2,7 @@
   "mcpServers": {
     "qawai": {
       "command": "npx",
-      "args": ["-y", "qawai@1.7.0", "mcp"]
+      "args": ["-y", "qawai@1.8.0", "mcp"]
     }
   }
 }
